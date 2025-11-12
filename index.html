@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalyani 💖</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffc0cb, #ff69b4);
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 20px;
+      color: white;
+      text-shadow: 0 0 10px rgba(255,255,255,0.8);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      font-size: 3rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    .profile {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      padding: 50px 20px;
+    }
+
+    .photo {
+      flex: 1;
+      min-width: 250px;
+      display: flex;
+      justify-content: center;
+      animation: slideInLeft 2s ease;
+    }
+
+    .photo img {
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.8);
+      border: 5px solid white;
+    }
+
+    .content {
+      flex: 1;
+      min-width: 280px;
+      color: white;
+      padding: 30px;
+      animation: slideInRight 2s ease;
+    }
+
+    .content h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.7);
+    }
+
+    .content p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      text-shadow: 0 0 10px rgba(255,255,255,0.4);
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 50px 20px;
+      animation: fadeIn 2s ease;
+    }
+
+    .gallery img {
+      width: 220px;
+      height: 220px;
+      border-radius: 20px;
+      object-fit: cover;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.7);
+      transition: transform 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: white;
+      opacity: 0.9;
+      font-size: 1rem;
+    }
+
+    /* Floating hearts animation */
+    .hearts {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      z-index: -1;
+    }
+
+    .heart {
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      transform: rotate(45deg);
+      animation: float 6s linear infinite;
+      opacity: 0.7;
+    }
+
+    .heart::before,
+    .heart::after {
+      content: '';
+      position: absolute;
+      width: 20px;
+      height: 20px;
+      background: pink;
+      border-radius: 50%;
+    }
+
+    .heart::before {
+      top: -10px;
+      left: 0;
+    }
+
+    .heart::after {
+      left: 10px;
+      top: 0;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(100vh) rotate(45deg); opacity: 0.8; }
+      100% { transform: translateY(-10vh) rotate(45deg); opacity: 0; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideInLeft {
+      from { transform: translateX(-50px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes slideInRight {
+      from { transform: translateX(50px); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="hearts"></div>
+
+  <header>
+    <h1>Kalyani 💖</h1>
+    <p>You are  that one person whose smile can make even an ordinary day feel special. 🌸 🌸</p>
+  </header>
+
+  <section class="profile">
+    <div class="photo">
+      <img src="kalyani.jpg" alt="Kalyani">
+    </div>
+    <div class="content">
+      <h2>Dear Kalyani</h2>
+      <p>
+       Every time I see you, my day instantly gets better.
+       You have this simple magic__ your smile, your voice, your presence — that makes everything feel right.
+       I don’t know what the future holds, but I just know that you’re someone truly special to me. 💫 💫
+      </p>
+    </div>
+  </section>
+  <section class="gallery">
+    <img src="kalyani 2.jpeg" alt="Gallery 1">
+    <img src="kalyani 3.jpeg" alt="Gallery 2">
+    <img src="kalyani 4.jpeg" alt="Gallery 3">
+  </section>
+
+  <footer>💌 Made with admiration and pink vibes 💕</footer>
+
+  <script>
+    // Floating hearts
+    const hearts = document.querySelector('.hearts');
+    for (let i = 0; i < 25; i++) {
+      const heart = document.createElement('div');
+      heart.classList.add('heart');
+      heart.style.left = Math.random() * 100 + 'vw';
+      heart.style.animationDuration = 3 + Math.random() * 5 + 's';
+      heart.style.opacity = Math.random();
+      heart.style.width = heart.style.height = 10 + Math.random() * 20 + 'px';
+      hearts.appendChild(heart);
+    }
+  </script>
+  <audio autoplay loop>
+  <source src="love.mp3" type="audio/mpeg">
+  Your browser does not support the audio element.
+</audio>
+</body>
+</html>
